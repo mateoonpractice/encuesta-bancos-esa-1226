@@ -2,8 +2,8 @@
 
 Formulario web para entrevistas presenciales (tablet/celular), con funcionamiento sin conexión y sincronización a Supabase.
 
-- Formulario: https://encuesta.gravitydatalabs.com/encuesta-bancos-esa-1226/ (`?prueba=1` = modo prueba)
-- Descarga de la base en Excel: https://encuesta.gravitydatalabs.com/encuesta-bancos-esa-1226/descargar.html (con clave)
+- Formulario: https://cxbancos.gravitydatalabs.com/encuesta-bancos-esa-1226/ (`?prueba=1` = modo prueba)
+- Descarga de la base en Excel: https://cxbancos.gravitydatalabs.com/encuesta-bancos-esa-1226/descargar.html (con clave)
 
 ## Estructura
 - `encuesta-bancos-esa-1226/cuestionario.json`: **fuente única** del cuestionario (textos, códigos, reglas). La misma versión debe estar cargada en `public.cuestionario` de Supabase.
