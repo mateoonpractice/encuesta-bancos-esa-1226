@@ -1,0 +1,2958 @@
+{
+ "estudio": "Customer Experience SISTEMA FEDECRÉDITO 2026",
+ "version": "2026-12-18.1",
+ "zona_horaria": "America/El_Salvador",
+ "cierre": "¡Muchas gracias por su colaboración, que tenga un feliz día!",
+ "listas": {
+  "ENTIDADES": [
+   {
+    "codigo": "1",
+    "etiqueta": "Banco Izalqueño de los Trabajadores"
+   },
+   {
+    "codigo": "2",
+    "etiqueta": "BANCOFIT"
+   },
+   {
+    "codigo": "3",
+    "etiqueta": "BANCOMI"
+   },
+   {
+    "codigo": "4",
+    "etiqueta": "Banco de los Trabajadores Salvadoreños (BTS)"
+   },
+   {
+    "codigo": "5",
+    "etiqueta": "Caja de Crédito de Acajutla"
+   },
+   {
+    "codigo": "6",
+    "etiqueta": "Caja de Crédito de Aguilares"
+   },
+   {
+    "codigo": "7",
+    "etiqueta": "Caja de Crédito de Ahuachapán"
+   },
+   {
+    "codigo": "8",
+    "etiqueta": "Caja de Crédito de Armenia"
+   },
+   {
+    "codigo": "9",
+    "etiqueta": "Caja de Crédito de Atiquizaya"
+   },
+   {
+    "codigo": "10",
+    "etiqueta": "Caja de Crédito de Berlín"
+   },
+   {
+    "codigo": "11",
+    "etiqueta": "Caja de Crédito de Candelaria de la Frontera"
+   },
+   {
+    "codigo": "12",
+    "etiqueta": "Caja de Crédito de Chalatenango"
+   },
+   {
+    "codigo": "13",
+    "etiqueta": "Caja de Crédito de Chalchuapa"
+   },
+   {
+    "codigo": "14",
+    "etiqueta": "Caja de Crédito de Ciudad Arce"
+   },
+   {
+    "codigo": "15",
+    "etiqueta": "Caja de Crédito de Ciudad Barrios"
+   },
+   {
+    "codigo": "16",
+    "etiqueta": "Caja de Crédito de Cojutepeque"
+   },
+   {
+    "codigo": "17",
+    "etiqueta": "Caja de Crédito de Concepción Batres"
+   },
+   {
+    "codigo": "18",
+    "etiqueta": "Caja de Crédito de Ilobasco"
+   },
+   {
+    "codigo": "19",
+    "etiqueta": "Caja de Crédito de Izalco"
+   },
+   {
+    "codigo": "20",
+    "etiqueta": "Caja de Crédito de Jocoro"
+   },
+   {
+    "codigo": "21",
+    "etiqueta": "Caja de Crédito de Juayúa"
+   },
+   {
+    "codigo": "22",
+    "etiqueta": "Caja de Crédito de Jucuapa"
+   },
+   {
+    "codigo": "23",
+    "etiqueta": "Caja de Crédito de La Libertad"
+   },
+   {
+    "codigo": "24",
+    "etiqueta": "Caja de Crédito de La Unión"
+   },
+   {
+    "codigo": "25",
+    "etiqueta": "Caja de Crédito de Nueva Concepción"
+   },
+   {
+    "codigo": "26",
+    "etiqueta": "Caja de Crédito de Olocuilta"
+   },
+   {
+    "codigo": "27",
+    "etiqueta": "Caja de Crédito de Quezaltepeque"
+   },
+   {
+    "codigo": "28",
+    "etiqueta": "Caja de Crédito de San Agustín"
+   },
+   {
+    "codigo": "29",
+    "etiqueta": "Caja de Crédito de San Alejo"
+   },
+   {
+    "codigo": "30",
+    "etiqueta": "Caja de Crédito de San Francisco Gotera"
+   },
+   {
+    "codigo": "31",
+    "etiqueta": "Caja de Crédito de San Ignacio"
+   },
+   {
+    "codigo": "32",
+    "etiqueta": "Caja de Crédito de San Martín"
+   },
+   {
+    "codigo": "33",
+    "etiqueta": "Caja de Crédito de San Miguel"
+   },
+   {
+    "codigo": "34",
+    "etiqueta": "Caja de Crédito de San Pedro Nonualco"
+   },
+   {
+    "codigo": "35",
+    "etiqueta": "Caja de Crédito de San Salvador"
+   },
+   {
+    "codigo": "36",
+    "etiqueta": "Caja de Crédito de San Sebastián"
+   },
+   {
+    "codigo": "37",
+    "etiqueta": "Caja de Crédito de San Vicente"
+   },
+   {
+    "codigo": "38",
+    "etiqueta": "Caja de Crédito de Santa Ana"
+   },
+   {
+    "codigo": "39",
+    "etiqueta": "Caja de Crédito de Santa Rosa de Lima"
+   },
+   {
+    "codigo": "40",
+    "etiqueta": "Caja de Crédito de Santiago de María"
+   },
+   {
+    "codigo": "41",
+    "etiqueta": "Caja de Crédito de Santiago Nonualco"
+   },
+   {
+    "codigo": "42",
+    "etiqueta": "Caja de Crédito de Sensuntepeque"
+   },
+   {
+    "codigo": "43",
+    "etiqueta": "Caja de Crédito de Sonsonate"
+   },
+   {
+    "codigo": "44",
+    "etiqueta": "Caja de Crédito de Soyapango"
+   },
+   {
+    "codigo": "45",
+    "etiqueta": "Caja de Crédito de Suchitoto"
+   },
+   {
+    "codigo": "46",
+    "etiqueta": "Caja de Crédito de Tenancingo"
+   },
+   {
+    "codigo": "47",
+    "etiqueta": "Caja de Crédito de Tonacatepeque"
+   },
+   {
+    "codigo": "48",
+    "etiqueta": "Caja de Crédito de Usulután"
+   },
+   {
+    "codigo": "49",
+    "etiqueta": "Caja de Crédito de Zacatecoluca"
+   },
+   {
+    "codigo": "50",
+    "etiqueta": "Caja de Crédito Colonia Médica"
+   },
+   {
+    "codigo": "51",
+    "etiqueta": "Caja de Crédito de San Juan Opico"
+   },
+   {
+    "codigo": "52",
+    "etiqueta": "MI BANCO"
+   },
+   {
+    "codigo": "53",
+    "etiqueta": "PRIBANTSA"
+   },
+   {
+    "codigo": "54",
+    "etiqueta": "Primer Banco de los Trabajadores (PBT)"
+   },
+   {
+    "codigo": "55",
+    "etiqueta": "FEDECRÉDITO"
+   },
+   {
+    "codigo": "56",
+    "etiqueta": "Agencia Multiplaza"
+   },
+   {
+    "codigo": "57",
+    "etiqueta": "Agencia World Trade Center"
+   },
+   {
+    "codigo": "58",
+    "etiqueta": "FEDESERVI"
+   }
+  ]
+ },
+ "preguntas": [
+  {
+   "codigo": "LUGAR",
+   "seccion": "Control de campo",
+   "tipo": "unica",
+   "titulo": "Lugar en el que se está encuestando",
+   "obligatoria": true,
+   "instruccion": "Encuestador: seleccione el lugar (no se pregunta). Se recuerda entre entrevistas del día.",
+   "opciones_de_lista": "ENTIDADES",
+   "buscador": true,
+   "orden": 1
+  },
+  {
+   "codigo": "ACEPTA",
+   "seccion": "Introducción",
+   "tipo": "unica",
+   "titulo": "¿La persona acepta la entrevista?",
+   "obligatoria": true,
+   "texto_previo": "Muy buenos días/tardes. En SISTEMA FEDECRÉDITO nos interesa conocer la opinión de nuestros socios y clientes, ya que sus comentarios nos ayudan a mejorar continuamente nuestros productos y servicios, así como la experiencia que les brindamos.\n\nPor ello, agradeceríamos que nos brindara aproximadamente 15 minutos de su tiempo para participar en una breve entrevista, en la que le realizaremos algunas preguntas sobre su experiencia con nosotros.",
+   "instruccion": "Encuestador: si la persona acepta ser entrevistada, continúe. Si rechaza la entrevista, agradezca amablemente y termine.",
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí, acepta"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No acepta"
+    }
+   ],
+   "terminar_si": {
+    "p": "ACEPTA",
+    "op": "en",
+    "valores": [
+     "2"
+    ]
+   },
+   "estado_si_termina": "rechazo",
+   "orden": 2
+  },
+  {
+   "codigo": "P1",
+   "seccion": "Situación actual",
+   "tipo": "multiple",
+   "titulo": "¿Con cuál/cuáles Cajas de Crédito o Bancos de los Trabajadores del SISTEMA FEDECRÉDITO posee productos financieros?",
+   "obligatoria": true,
+   "opciones_de_lista": "ENTIDADES",
+   "buscador": true,
+   "instruccion": "Mostrar todas las opciones.",
+   "orden": 3
+  },
+  {
+   "codigo": "P2",
+   "seccion": "Situación actual",
+   "tipo": "unica",
+   "titulo": "¿Cuál es su Caja de Crédito o Banco de los Trabajadores principal, con la que tiene la mayoría de sus productos financieros?",
+   "obligatoria": true,
+   "opciones_desde": {
+    "pregunta": "P1",
+    "modo": "marcadas"
+   },
+   "autocompletar_si_una": true,
+   "orden": 4
+  },
+  {
+   "codigo": "P3",
+   "seccion": "Situación actual",
+   "tipo": "multiple",
+   "titulo": "De los siguientes tipos de productos y servicios, ¿podría indicarme cuál o cuáles hace uso/posee con SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Productos de Ahorro"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Productos de Crédito"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Tarjeta de Débito"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Tarjeta de Crédito"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Pago de colectores"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Remesas Familiares"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Póliza de Seguros"
+    }
+   ],
+   "orden": 5
+  },
+  {
+   "codigo": "P4",
+   "seccion": "Salud de marca",
+   "tipo": "abierta",
+   "titulo": "¿Qué es lo primero que se le viene a la mente cuando escucha SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 6
+  },
+  {
+   "codigo": "P5",
+   "seccion": "Salud de marca",
+   "tipo": "abierta",
+   "titulo": "Si tuviera que describir con 3 palabras (adjetivos calificativos) al SISTEMA FEDECRÉDITO, ¿cuáles serían?",
+   "obligatoria": true,
+   "casillas": 3,
+   "casillas_obligatorias": 3,
+   "orden": 7
+  },
+  {
+   "codigo": "P6",
+   "seccion": "Salud de marca",
+   "tipo": "unica",
+   "titulo": "En comparación con el año pasado, ¿cómo ha cambiado su confianza en el SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Confío menos que antes"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Confío igual que antes"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Confío más que antes"
+    }
+   ],
+   "orden": 8
+  },
+  {
+   "codigo": "P7",
+   "seccion": "Productos de Ahorro",
+   "tipo": "abierta",
+   "titulo": "¿Cuál es la razón por la que actualmente no posee productos de ahorro?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "1"
+    ]
+   },
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 9
+  },
+  {
+   "codigo": "P8",
+   "seccion": "Productos de Ahorro",
+   "tipo": "multiple",
+   "titulo": "¿Estaría interesado/a en alguno de los siguientes productos de ahorro que ofrece el SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "1"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Cuenta de Ahorros"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Cuenta de Ahorro Infantil"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Cuenta de Ahorro Programado"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Cuenta de Ahorro Crece Mujer"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Depósito a Plazo"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Ninguno",
+     "exclusiva": true
+    }
+   ],
+   "orden": 10
+  },
+  {
+   "codigo": "P9",
+   "seccion": "Productos de Ahorro",
+   "tipo": "multiple",
+   "titulo": "¿Qué factores lo/la motivarían a adquirir un producto de ahorro?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "1"
+      ]
+     },
+     {
+      "p": "P8",
+      "op": "en",
+      "valores": [
+       "6"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Beneficios, ofertas o promociones"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Mejores tasas de interés"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Buena atención al cliente"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Rapidez y eficiencia en los procesos"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Ubicación conveniente de las agencias"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Mayor cobertura de cajeros automáticos"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No estoy interesado en productos de ahorro",
+     "exclusiva": true
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 11
+  },
+  {
+   "codigo": "P10",
+   "seccion": "Productos de Crédito",
+   "tipo": "unica",
+   "titulo": "¿Algún ejecutivo del SISTEMA FEDECRÉDITO le ha ofrecido un producto de crédito?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "2"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "No recuerda"
+    }
+   ],
+   "orden": 12
+  },
+  {
+   "codigo": "P11",
+   "seccion": "Productos de Crédito",
+   "tipo": "unica",
+   "titulo": "¿Estaría interesado/a en aplicar a un Crédito del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "2"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    }
+   ],
+   "orden": 13
+  },
+  {
+   "codigo": "P12",
+   "seccion": "Productos de Crédito",
+   "tipo": "multiple",
+   "titulo": "¿Cuál o cuáles de los siguientes productos de crédito le interesaría adquirir?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "2"
+      ]
+     },
+     {
+      "p": "P11",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Crédito Personal"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Crédito Popular"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Crédito para Micro, Pequeña y Mediana empresa"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Crédito de Vivienda"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Crédito Agropecuario"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 14
+  },
+  {
+   "codigo": "P13",
+   "seccion": "Tarjeta de Débito",
+   "tipo": "unica",
+   "titulo": "Anteriormente mencionó que no posee una Tarjeta de Débito del SISTEMA FEDECRÉDITO. ¿Estaría interesado/a en solicitar una?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "3"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    }
+   ],
+   "orden": 15
+  },
+  {
+   "codigo": "P14",
+   "seccion": "Tarjeta de Débito",
+   "tipo": "multiple",
+   "titulo": "¿Qué factores lo motivarían a adquirir una Tarjeta de Débito del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "3"
+      ]
+     },
+     {
+      "p": "P13",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Descuentos, promociones y beneficios por su uso"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Facilidad para realizar compras y pagos"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Mayor seguridad al no manejar efectivo"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Acceso a una amplia red de cajeros automáticos"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Facilidad para consultar saldos y movimientos"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Facilidad y rapidez para obtener la tarjeta"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 16
+  },
+  {
+   "codigo": "P15",
+   "seccion": "Tarjeta de Débito",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones por las que no está interesado/a en solicitar una Tarjeta de Débito del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "3"
+      ]
+     },
+     {
+      "p": "P13",
+      "op": "en",
+      "valores": [
+       "2"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Prefiero manejar efectivo"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Costos o comisiones asociados a su uso"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "No sé cómo utilizarla"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Me genera desconfianza o preocupación por la seguridad"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "No la necesito"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Prefiero las tarjetas de otras instituciones financieras"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No ofrece suficientes beneficios, promociones o descuentos"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 17
+  },
+  {
+   "codigo": "P16",
+   "seccion": "Tarjeta de Crédito",
+   "tipo": "unica",
+   "titulo": "Anteriormente mencionó que no posee una Tarjeta de Crédito del SISTEMA FEDECRÉDITO. ¿Estaría interesado/a en solicitar una?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "no_en",
+    "valores": [
+     "4"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    }
+   ],
+   "orden": 18
+  },
+  {
+   "codigo": "P17",
+   "seccion": "Tarjeta de Crédito",
+   "tipo": "multiple",
+   "titulo": "¿Qué factores lo motivarían a adquirir una Tarjeta de Crédito del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "4"
+      ]
+     },
+     {
+      "p": "P16",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Tasas de interés más bajas"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Información clara sobre su uso, costos y beneficios"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Programas de puntos o recompensas por su uso"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Descuentos y promociones en comercios afiliados"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Mayor cobertura de cajeros automáticos"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Facilidad y rapidez para obtener la tarjeta"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Cuotas sin intereses para realizar compras"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Membresía gratuita o menores comisiones"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 19
+  },
+  {
+   "codigo": "P18",
+   "seccion": "Tarjeta de Crédito",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones por las que no está interesado/a en solicitar una Tarjeta de Crédito del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "no_en",
+      "valores": [
+       "4"
+      ]
+     },
+     {
+      "p": "P16",
+      "op": "en",
+      "valores": [
+       "2"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Prefiero manejar efectivo"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Tasas de interés elevadas"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "No sé cómo utilizarla"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Me genera desconfianza o preocupación por la seguridad"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "No la necesito"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "El proceso para obtenerla es complicado o tardado"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Prefiero las tarjetas de otras instituciones financieras"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "No ofrece suficientes beneficios, promociones o descuentos"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 20
+  },
+  {
+   "codigo": "P19",
+   "seccion": "Remesas Familiares",
+   "tipo": "unica",
+   "titulo": "En comparación con el año pasado, ¿cómo ha cambiado el monto de las Remesas Familiares que recibe?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "en",
+    "valores": [
+     "6"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Recibo un monto mayor"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Recibo el mismo monto"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Recibo un monto menor"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "No sabe / No recuerda",
+     "no_leer": true
+    }
+   ],
+   "orden": 21
+  },
+  {
+   "codigo": "P20",
+   "seccion": "Remesas Familiares",
+   "tipo": "multiple",
+   "titulo": "¿Dónde cobra habitualmente sus Remesas Familiares?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P3",
+    "op": "en",
+    "valores": [
+     "6"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "En el SISTEMA FEDECRÉDITO"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "En otras instituciones o establecimientos"
+    }
+   ],
+   "orden": 22
+  },
+  {
+   "codigo": "P21",
+   "seccion": "Remesas Familiares",
+   "tipo": "multiple",
+   "titulo": "¿En cuáles de los siguientes lugares, fuera del SISTEMA FEDECRÉDITO, cobra sus Remesas Familiares?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "en",
+      "valores": [
+       "6"
+      ]
+     },
+     {
+      "p": "P20",
+      "op": "en",
+      "valores": [
+       "2"
+      ]
+     }
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Bancos"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Cooperativas"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Supermercados"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Plataformas en línea"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Puntos AKI PAGO"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "TIGO MONEY"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Farmacias"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Tiendas de conveniencia"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 23
+  },
+  {
+   "codigo": "P22",
+   "seccion": "Remesas Familiares",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles de los siguientes canales del SISTEMA FEDECRÉDITO utiliza para cobrar sus Remesas Familiares?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Agencias de las Cajas de Crédito y los Bancos de los Trabajadores"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "FEDE PUNTO VECINO"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "FEDE BANKING"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "FEDE MÓVIL"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "FEDESERVI"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "FEDE RED 365"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Depósito a Cuenta de Ahorros"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "en",
+      "valores": [
+       "6"
+      ]
+     },
+     {
+      "p": "P20",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "orden": 24
+  },
+  {
+   "codigo": "P23",
+   "seccion": "Remesas Familiares",
+   "tipo": "multiple",
+   "titulo": "Además de los canales que utiliza actualmente, ¿qué otros canales del SISTEMA FEDECRÉDITO conoce para cobrar sus Remesas Familiares?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Agencias de las Cajas de Crédito y los Bancos de los Trabajadores"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "FEDE PUNTO VECINO"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "FEDE BANKING"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "FEDE MÓVIL"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "FEDESERVI"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "FEDE RED 365"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Depósito a Cuenta de Ahorros"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Ninguno",
+     "exclusiva": true
+    }
+   ],
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "en",
+      "valores": [
+       "6"
+      ]
+     },
+     {
+      "p": "P20",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "ocultar_marcadas_en": {
+    "pregunta": "P22",
+    "excepto": [
+     "8",
+     "9"
+    ]
+   },
+   "orden": 25
+  },
+  {
+   "codigo": "P24",
+   "seccion": "Remesas Familiares",
+   "tipo": "multiple",
+   "titulo": "¿Por qué razones no utiliza otros canales del SISTEMA FEDECRÉDITO para cobrar sus Remesas Familiares?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "No sabía que podía cobrar remesas en esos canales"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No sé cómo utilizarlos"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Prefiero recibir atención presencial"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "El canal que utilizo actualmente me resulta más cómodo"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Los otros canales no están cerca de mi ubicación"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "No me generan confianza"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "He tenido inconvenientes al utilizarlos"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Los procesos me parecen complicados"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No tengo necesidad de utilizar otros canales"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P3",
+      "op": "en",
+      "valores": [
+       "6"
+      ]
+     },
+     {
+      "p": "P20",
+      "op": "en",
+      "valores": [
+       "1"
+      ]
+     }
+    ]
+   },
+   "orden": 26
+  },
+  {
+   "codigo": "P25",
+   "seccion": "Póliza de Seguros",
+   "tipo": "unica",
+   "titulo": "¿Conoce la compañía SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    }
+   ],
+   "instruccion": "Aunque responda «No», continúe a P26. Es posible que tenga un seguro asociado a un crédito sin identificar a la aseguradora.",
+   "orden": 27
+  },
+  {
+   "codigo": "P26",
+   "seccion": "Póliza de Seguros",
+   "tipo": "unica",
+   "titulo": "¿Actualmente tiene contratado algún seguro con SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sí"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No"
+    }
+   ],
+   "orden": 28
+  },
+  {
+   "codigo": "P27",
+   "seccion": "Póliza de Seguros",
+   "tipo": "escala",
+   "titulo": "En una escala de 0 a 10, donde 0 significa «No lo recomendaría» y 10 «Lo recomendaría totalmente», ¿qué tan dispuesto estaría a recomendar SEGUROS FEDECRÉDITO a sus familiares o amigos?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "escala": {
+    "min": 0,
+    "max": 10,
+    "etiqueta_min": "No lo recomendaría",
+    "etiqueta_max": "Lo recomendaría totalmente"
+   },
+   "orden": 29
+  },
+  {
+   "codigo": "P28",
+   "seccion": "Póliza de Seguros",
+   "tipo": "multiple",
+   "titulo": "¿Cuál o cuáles de los siguientes seguros adicionales le interesaría contratar con SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Seguro colectivo de vida"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Seguro colectivo de deuda"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Seguro de gastos médicos"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Seguro de automotores"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Seguro de incendios"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Seguros varios"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Seguro de suma garantizada"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Ninguno",
+     "exclusiva": true
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 30
+  },
+  {
+   "codigo": "P29",
+   "seccion": "Póliza de Seguros",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones por las que actualmente no tiene un seguro con SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "2"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "No me han ofrecido sus seguros"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "No conozco sus productos ni beneficios"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Ya tengo un seguro con otra compañía"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "No considero necesario contratar un seguro"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Los precios o primas me parecen elevados"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "No cuento con presupuesto para contratarlo"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "He tenido malas experiencias con seguros"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "No tengo suficiente confianza en la compañía"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 31
+  },
+  {
+   "codigo": "P30",
+   "seccion": "Póliza de Seguros",
+   "tipo": "multiple",
+   "titulo": "¿Qué factores lo motivarían a contratar un seguro con SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "2"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Precios o primas más accesibles"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Mayor cobertura y beneficios"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Facilidad y rapidez para contratarlo"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Información clara sobre coberturas y condiciones"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Facilidad para realizar pagos"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Atención y asesoría personalizada"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Rapidez y facilidad en los procesos de reclamos"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Promociones o beneficios adicionales"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No estoy interesado en contratar seguros",
+     "exclusiva": true
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 32
+  },
+  {
+   "codigo": "P31A",
+   "seccion": "Uso de canales",
+   "tipo": "multiple",
+   "titulo": "De los siguientes canales de atención, ¿cuáles conoce?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Agencias (atención presencial)"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Centro de Llamadas (Call Center)"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Cajeros automáticos FEDE RED 365"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "FEDE MÓVIL (aplicación)"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "FEDE BANKING (banca en línea)"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "FEDE PUNTO VECINO (CNB)"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "FEDESERVI"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Kioscos Financieros"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Fede, asistente virtual"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Ninguno",
+     "exclusiva": true
+    }
+   ],
+   "orden": 33
+  },
+  {
+   "codigo": "P31B",
+   "seccion": "Uso de canales",
+   "tipo": "multiple",
+   "titulo": "De los siguientes canales de atención, ¿cuáles ha utilizado en los últimos 45 días?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Agencias (atención presencial)"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Centro de Llamadas (Call Center)"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Cajeros automáticos FEDE RED 365"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "FEDE MÓVIL (aplicación)"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "FEDE BANKING (banca en línea)"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "FEDE PUNTO VECINO (CNB)"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "FEDESERVI"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Kioscos Financieros"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Fede, asistente virtual"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Ninguno",
+     "exclusiva": true
+    }
+   ],
+   "opciones_desde": {
+    "pregunta": "P31A",
+    "modo": "marcadas",
+    "siempre": [
+     "10"
+    ]
+   },
+   "orden": 34
+  },
+  {
+   "codigo": "P32",
+   "seccion": "Uso de canales",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones por las que prefiere acudir a una agencia para realizar sus gestiones, en lugar de utilizar otros canales del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Prefiero recibir atención personalizada"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Me genera mayor confianza realizar mis gestiones presencialmente"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Desconozco los otros canales disponibles"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "No sé cómo utilizar los otros canales"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Los otros canales no permiten realizar las gestiones que necesito",
+     "abre_texto": "¿Qué gestiones no ha podido realizar?"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Considero más fácil realizar mis gestiones en una agencia"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "He tenido inconvenientes al utilizar otros canales",
+     "abre_texto": "¿Qué inconvenientes se le han presentado? ¿Y en qué canal?"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "No tengo acceso a internet o dispositivos adecuados"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "La agencia está cerca de mi ubicación"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "También utilizo otros canales, según el tipo de gestión"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 35
+  },
+  {
+   "codigo": "P33",
+   "seccion": "Uso de canales",
+   "tipo": "multiple",
+   "titulo": "¿Qué lo motivaría a utilizar otros canales del SISTEMA FEDECRÉDITO para realizar sus gestiones?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Conocer mejor los canales disponibles y sus beneficios"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Recibir orientación sobre cómo utilizarlos"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Mayor facilidad de uso"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Mayor seguridad y confianza"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Poder realizar más tipos de gestiones"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Mayor rapidez en las operaciones"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Menores costos o comisiones"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Mayor disponibilidad y estabilidad de los canales"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No estoy interesado en utilizar otros canales",
+     "exclusiva": true
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 36
+  },
+  {
+   "codigo": "P34",
+   "seccion": "Experiencia en agencias",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con la atención recibida en las agencias (atención presencial) de las Cajas de Crédito y los Bancos de los Trabajadores del SISTEMA FEDECRÉDITO? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 37
+  },
+  {
+   "codigo": "P35",
+   "seccion": "Experiencia en agencias",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia en las agencias (atención presencial) del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Buena atención al cliente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Rapidez para resolver mi gestión"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Poco tiempo de espera"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Instalaciones limpias y en buen estado"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "El ejecutivo resolvió mis dudas"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Atención poco amable"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No resolvieron mi gestión"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Tiempo de espera prolongado"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Instalaciones en malas condiciones"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "El ejecutivo no tenía suficiente conocimiento"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 38
+  },
+  {
+   "codigo": "P36",
+   "seccion": "Experiencia en agencias",
+   "tipo": "multiple",
+   "titulo": "¿Qué emociones le genera la atención presencial en las agencias del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Enojo"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Frustración"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Preocupación"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Indiferente"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Tranquilidad"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Satisfacción"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Felicidad"
+    }
+   ],
+   "orden": 39
+  },
+  {
+   "codigo": "P37",
+   "seccion": "Experiencia con el Call Center",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con la atención recibida a través del Call Center del SISTEMA FEDECRÉDITO? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "2"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 40
+  },
+  {
+   "codigo": "P38",
+   "seccion": "Experiencia con el Call Center",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia con el Call Center del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "2"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Buena atención al cliente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Rapidez para resolver mi gestión"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Poco tiempo de espera"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Atención amable del ejecutivo"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "El ejecutivo resolvió mis dudas"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Atención poco amable"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No resolvieron mi gestión o consulta"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Tiempo de espera prolongado"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No contestaron mi llamada"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "El ejecutivo no tenía suficiente conocimiento"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 41
+  },
+  {
+   "codigo": "P39",
+   "seccion": "Experiencia en cajeros automáticos FEDE RED 365",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con su experiencia utilizando los cajeros automáticos FEDE RED 365? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "3"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 42
+  },
+  {
+   "codigo": "P40",
+   "seccion": "Experiencia en cajeros automáticos FEDE RED 365",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia utilizando los cajeros automáticos FEDE RED 365?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "3"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Funcionan correctamente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Son fáciles de utilizar"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Están ubicados en puntos estratégicos"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Están disponibles las 24 horas"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Permiten realizar diferentes operaciones"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Se encuentran fuera de servicio con frecuencia"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No cuentan con efectivo cuando los necesito"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Son difíciles de utilizar"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No hay cajeros cerca de mi ubicación"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Las operaciones disponibles son limitadas",
+     "abre_texto": "¿Qué operaciones quisiera realizar?"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 43
+  },
+  {
+   "codigo": "P41",
+   "seccion": "Experiencia en FEDE MÓVIL",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con su experiencia utilizando la aplicación FEDE MÓVIL? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "4"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 44
+  },
+  {
+   "codigo": "P42",
+   "seccion": "Experiencia en FEDE MÓVIL",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia utilizando la aplicación FEDE MÓVIL?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "4"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Es fácil de utilizar"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Está disponible cuando la necesito"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Funciona correctamente"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Permite realizar diferentes operaciones"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Las operaciones son rápidas"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Es difícil de utilizar"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Presenta fallas o interrupciones frecuentes",
+     "abre_texto": "¿Qué fallas se le han presentado?"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Algunas funciones no están habilitadas",
+     "abre_texto": "¿Qué funciones quisiera tener disponibles?"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Las operaciones disponibles son limitadas",
+     "abre_texto": "¿Qué operaciones quisiera poder realizar?"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Solicita cambios de contraseña con demasiada frecuencia"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Las operaciones son lentas"
+    },
+    {
+     "codigo": "12",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 45
+  },
+  {
+   "codigo": "P43",
+   "seccion": "Experiencia en FEDE BANKING",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con su experiencia utilizando FEDE BANKING? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "5"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 46
+  },
+  {
+   "codigo": "P44",
+   "seccion": "Experiencia en FEDE BANKING",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia utilizando FEDE BANKING?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "5"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Es fácil de utilizar"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Está disponible cuando la necesito"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Funciona correctamente"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Permite realizar diferentes operaciones"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Las operaciones son rápidas"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Es difícil de utilizar"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Presenta fallas o interrupciones frecuentes",
+     "abre_texto": "¿Qué fallas se le han presentado?"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Algunas funciones no están habilitadas",
+     "abre_texto": "¿Qué funciones quisiera tener disponibles?"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Las operaciones disponibles son limitadas",
+     "abre_texto": "¿Qué operaciones quisiera poder realizar?"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Las operaciones son lentas"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 47
+  },
+  {
+   "codigo": "P45",
+   "seccion": "Experiencia en los FEDE PUNTO VECINO",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con la atención recibida en los FEDE PUNTO VECINO? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "6"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 48
+  },
+  {
+   "codigo": "P46",
+   "seccion": "Experiencia en los FEDE PUNTO VECINO",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia en los FEDE PUNTO VECINO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "6"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Buena atención al cliente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Rapidez para resolver mi gestión"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Poco tiempo de espera"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Resolvieron satisfactoriamente mi gestión"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Atención poco amable"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "No resolvieron mi gestión",
+     "abre_texto": "¿Qué gestión no resolvieron?"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Tiempo de espera prolongado"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "El punto de atención estaba cerrado"
+    },
+    {
+     "codigo": "98",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 49
+  },
+  {
+   "codigo": "P47",
+   "seccion": "Experiencia en FEDESERVI",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con la atención recibida en FEDESERVI? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "7"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 50
+  },
+  {
+   "codigo": "P48",
+   "seccion": "Experiencia en FEDESERVI",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia en FEDESERVI?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "7"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Buena atención al cliente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Rapidez para resolver mi gestión"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Poco tiempo de espera"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Resolvieron satisfactoriamente mi gestión"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Atención poco amable"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "No resolvieron mi gestión",
+     "abre_texto": "¿Qué gestión no resolvieron?"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Tiempo de espera prolongado"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "El punto de atención estaba cerrado"
+    },
+    {
+     "codigo": "98",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 51
+  },
+  {
+   "codigo": "P49",
+   "seccion": "Experiencia en los Kioscos Financieros",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con su experiencia utilizando los Kioscos Financieros? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "8"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 52
+  },
+  {
+   "codigo": "P50",
+   "seccion": "Experiencia en los Kioscos Financieros",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a su experiencia utilizando los Kioscos Financieros?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "8"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Funcionan correctamente"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Son fáciles de utilizar"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Están ubicados en puntos estratégicos"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Están disponibles cuando los necesito"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Permiten realizar diferentes operaciones"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Las operaciones son rápidas"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Son difíciles de utilizar"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Se encuentran fuera de servicio con frecuencia"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Las operaciones disponibles son limitadas",
+     "abre_texto": "¿Qué funciones quisiera tener disponibles?"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Las operaciones son lentas"
+    },
+    {
+     "codigo": "12",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 53
+  },
+  {
+   "codigo": "P51",
+   "seccion": "Experiencia con Fede",
+   "tipo": "escala",
+   "titulo": "¿Qué tan satisfecho está con su experiencia utilizando a Fede, el asistente virtual del SISTEMA FEDECRÉDITO? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "9"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 54
+  },
+  {
+   "codigo": "P52",
+   "seccion": "Experiencia con Fede",
+   "tipo": "multiple",
+   "titulo": "¿Cuáles son las principales razones de la calificación que otorgó a Fede, el asistente virtual del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "9"
+    ]
+   },
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Es fácil de utilizar"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Está disponible cuando la necesito"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Funciona correctamente"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Permite realizar diferentes operaciones"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Las operaciones son rápidas"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Es difícil de utilizar"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "No comprende correctamente mis consultas"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Sus funciones son limitadas"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "No resuelve mis consultas"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    }
+   ],
+   "orden": 55
+  },
+  {
+   "codigo": "P53",
+   "seccion": "Experiencia con Fede",
+   "tipo": "escala",
+   "titulo": "En una escala de 0 a 10, ¿qué tan probable es que recomiende a Fede, el asistente virtual del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "9"
+    ]
+   },
+   "escala": {
+    "min": 0,
+    "max": 10,
+    "etiqueta_min": "No lo recomendaría",
+    "etiqueta_max": "Lo recomendaría totalmente"
+   },
+   "orden": 56
+  },
+  {
+   "codigo": "P53_1",
+   "seccion": "Experiencia con Fede",
+   "tipo": "abierta",
+   "titulo": "¿Por qué no lo recomendaría?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P31B",
+      "op": "en",
+      "valores": [
+       "9"
+      ]
+     },
+     {
+      "p": "P53",
+      "op": "menor_igual",
+      "valor": 6
+     }
+    ]
+   },
+   "instruccion": "Encuestador, insistir 1 vez más: «¿Algo más?»",
+   "casillas": 2,
+   "casillas_obligatorias": 1,
+   "orden": 57
+  },
+  {
+   "codigo": "P53_2",
+   "seccion": "Experiencia con Fede",
+   "tipo": "abierta",
+   "titulo": "¿Qué tendría que mejorar para que usted le brinde una nota de 9 o 10 y esté totalmente dispuesto a recomendarlo?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P31B",
+      "op": "en",
+      "valores": [
+       "9"
+      ]
+     },
+     {
+      "p": "P53",
+      "op": "mayor_igual",
+      "valor": 7
+     },
+     {
+      "p": "P53",
+      "op": "menor_igual",
+      "valor": 8
+     }
+    ]
+   },
+   "instruccion": "Encuestador, insistir 1 vez más: «¿Algo más?»",
+   "casillas": 2,
+   "casillas_obligatorias": 1,
+   "orden": 58
+  },
+  {
+   "codigo": "P53_3",
+   "seccion": "Experiencia con Fede",
+   "tipo": "abierta",
+   "titulo": "¿Por qué está totalmente dispuesto a recomendarlo?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P31B",
+      "op": "en",
+      "valores": [
+       "9"
+      ]
+     },
+     {
+      "p": "P53",
+      "op": "mayor_igual",
+      "valor": 9
+     }
+    ]
+   },
+   "instruccion": "Encuestador, insistir 1 vez más: «¿Algo más?»",
+   "casillas": 2,
+   "casillas_obligatorias": 1,
+   "orden": 59
+  },
+  {
+   "codigo": "P54",
+   "seccion": "Experiencia con Fede",
+   "tipo": "abierta",
+   "titulo": "¿Qué funciones o información adicional le gustaría que se incorporaran en Fede, el asistente virtual del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P31B",
+    "op": "en",
+    "valores": [
+     "9"
+    ]
+   },
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 60
+  },
+  {
+   "codigo": "P55",
+   "seccion": "Experiencia con SEGUROS FEDECRÉDITO",
+   "tipo": "escala",
+   "titulo": "Con base en su experiencia con SEGUROS FEDECRÉDITO, ¿qué tan satisfecho está con la atención recibida? (Donde 1 es «nada satisfecho» y 10 es «muy satisfecho»)",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "escala": {
+    "min": 1,
+    "max": 10,
+    "etiqueta_min": "Nada satisfecho",
+    "etiqueta_max": "Muy satisfecho"
+   },
+   "orden": 61
+  },
+  {
+   "codigo": "P56",
+   "seccion": "Experiencia con SEGUROS FEDECRÉDITO",
+   "tipo": "abierta",
+   "titulo": "¿Cuál es la principal razón por la que otorgó esa calificación ({P55}) a la atención recibida en SEGUROS FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P26",
+    "op": "en",
+    "valores": [
+     "1"
+    ]
+   },
+   "piping": {
+    "{P55}": "valor"
+   },
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 62
+  },
+  {
+   "codigo": "P57",
+   "seccion": "NPS Institucional",
+   "tipo": "escala",
+   "titulo": "Pensando en su experiencia general con el SISTEMA FEDECRÉDITO, ¿qué tan dispuesto estaría a recomendar su Caja de Crédito o Banco de los Trabajadores a familiares o amigos?",
+   "obligatoria": true,
+   "escala": {
+    "min": 0,
+    "max": 10,
+    "etiqueta_min": "No lo recomendaría",
+    "etiqueta_max": "Lo recomendaría totalmente"
+   },
+   "orden": 63
+  },
+  {
+   "codigo": "P57_1",
+   "seccion": "NPS Institucional",
+   "tipo": "abierta",
+   "titulo": "¿Por qué no recomendaría al SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P57",
+    "op": "menor_igual",
+    "valor": 6
+   },
+   "instruccion": "Encuestador, insistir 2 veces más: «¿Algo más? ¿Algo más?»",
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 64
+  },
+  {
+   "codigo": "P57_2",
+   "seccion": "NPS Institucional",
+   "tipo": "abierta",
+   "titulo": "¿Qué tendría que hacer el SISTEMA FEDECRÉDITO para que usted le brinde una nota de 9 o 10 y esté totalmente dispuesto a recomendarlos?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "todas": [
+     {
+      "p": "P57",
+      "op": "mayor_igual",
+      "valor": 7
+     },
+     {
+      "p": "P57",
+      "op": "menor_igual",
+      "valor": 8
+     }
+    ]
+   },
+   "instruccion": "Encuestador, insistir 2 veces más: «¿Algo más? ¿Algo más?»",
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 65
+  },
+  {
+   "codigo": "P57_3",
+   "seccion": "NPS Institucional",
+   "tipo": "abierta",
+   "titulo": "¿Por qué está totalmente dispuesto a recomendar al SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "mostrar_si": {
+    "p": "P57",
+    "op": "mayor_igual",
+    "valor": 9
+   },
+   "instruccion": "Encuestador, insistir 2 veces más: «¿Algo más? ¿Algo más?»",
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 66
+  },
+  {
+   "codigo": "P58",
+   "seccion": "Customer Experience: CES institucional",
+   "tipo": "escala",
+   "titulo": "Pensando en las gestiones que ha realizado a través de los canales de atención del SISTEMA FEDECRÉDITO, ¿qué tan fácil le ha resultado realizarlas?",
+   "obligatoria": true,
+   "escala": {
+    "min": 1,
+    "max": 5,
+    "etiquetas": [
+     "Muy difícil",
+     "Difícil",
+     "Ni fácil ni difícil",
+     "Fácil",
+     "Muy fácil"
+    ]
+   },
+   "orden": 67
+  },
+  {
+   "codigo": "P59",
+   "seccion": "Customer Experience: CES institucional",
+   "tipo": "abierta",
+   "titulo": "¿Cuál es la principal razón por la que considera que realizar sus gestiones {P58}?",
+   "obligatoria": true,
+   "piping": {
+    "{P58}": {
+     "1": "fue difícil",
+     "2": "fue difícil",
+     "3": "no fue ni fácil ni difícil",
+     "4": "fue fácil",
+     "5": "fue fácil"
+    }
+   },
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 68
+  },
+  {
+   "codigo": "P60",
+   "seccion": "Customer Experience: Lealtad institucional",
+   "tipo": "escala",
+   "titulo": "¿Qué tan probable es que continúe utilizando los productos y servicios de su Caja de Crédito o Banco de los Trabajadores del SISTEMA FEDECRÉDITO?",
+   "obligatoria": true,
+   "escala": {
+    "min": 1,
+    "max": 5,
+    "etiquetas": [
+     "Nada probable",
+     "Poco probable",
+     "Indeciso",
+     "Probable",
+     "Muy probable"
+    ]
+   },
+   "orden": 69
+  },
+  {
+   "codigo": "P61",
+   "seccion": "Recomendaciones",
+   "tipo": "abierta",
+   "titulo": "¿Qué recomendaría mejorar en los canales de atención del SISTEMA FEDECRÉDITO para brindarle una mejor experiencia?",
+   "obligatoria": true,
+   "casillas": 3,
+   "casillas_obligatorias": 1,
+   "orden": 70
+  },
+  {
+   "codigo": "TEL",
+   "seccion": "Demográficos",
+   "tipo": "telefono",
+   "titulo": "Número de teléfono del encuestado",
+   "obligatoria": true,
+   "texto_previo": "Para finalizar, nos gustaría conocer algunos datos generales.",
+   "validacion": {
+    "regex": "^\\d{4}-?\\d{4}$",
+    "mensaje": "Ingrese un número de teléfono de 8 dígitos (solo números)",
+    "normalizar": "quitar_guion"
+   },
+   "orden": 71
+  },
+  {
+   "codigo": "P62",
+   "seccion": "Demográficos",
+   "tipo": "texto",
+   "titulo": "Nombre completo",
+   "obligatoria": true,
+   "orden": 72
+  },
+  {
+   "codigo": "P63",
+   "seccion": "Demográficos",
+   "tipo": "unica",
+   "titulo": "¿En qué rango de edad se encuentra?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "18 a 24 años"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "25 a 34 años"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "35 a 44 años"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "45 a 54 años"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "55 a 60 años"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "61 años o más"
+    }
+   ],
+   "orden": 73
+  },
+  {
+   "codigo": "P64",
+   "seccion": "Demográficos",
+   "tipo": "unica",
+   "titulo": "¿Cuál es su nivel educativo más alto alcanzado?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Sin estudios"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Primaria incompleta"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Primaria completa"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Secundaria incompleta"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Secundaria completa"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Estudios técnicos"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Estudios universitarios incompletos"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Estudios universitarios completos"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Posgrado"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Maestría o Doctorado completo"
+    }
+   ],
+   "orden": 74
+  },
+  {
+   "codigo": "P65",
+   "seccion": "Demográficos",
+   "tipo": "unica",
+   "titulo": "¿Cuál es su ocupación, es decir, qué clase de trabajo desempeña para vivir?",
+   "obligatoria": true,
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Empleado"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Dueño de negocio"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Comerciante"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Profesional independiente"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Estudiante"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Estudiante y trabajador"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Desempleado"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Ama de casa"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Jubilado"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Oficios varios (carpintero, albañil, etc.)"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otro (especificar)",
+     "abre_texto": "Especifique"
+    },
+    {
+     "codigo": "12",
+     "etiqueta": "NS/NR",
+     "no_leer": true
+    }
+   ],
+   "orden": 75
+  },
+  {
+   "codigo": "P66",
+   "seccion": "Demográficos",
+   "tipo": "unica",
+   "titulo": "Género del encuestado",
+   "obligatoria": true,
+   "instruccion": "Registre género por vista. No preguntar.",
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Hombre"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Mujer"
+    }
+   ],
+   "orden": 76
+  }
+ ]
+}

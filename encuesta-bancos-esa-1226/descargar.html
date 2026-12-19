@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Descargar base · Customer Experience 2026</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra"><div class="marca">Customer Experience 2026 · Descarga de base</div></header>
+<main>
+  <div class="tarjeta">
+    <h1>Descargar Excel</h1>
+    <form id="f">
+      <label for="clave">Clave de descarga</label>
+      <input id="clave" type="password" autocomplete="current-password" required>
+      <label class="op" style="margin-top:12px"><input id="pruebas" type="checkbox"><span>Incluir entrevistas de prueba</span></label>
+      <div class="fila"><button class="btn" id="btn" type="submit">Descargar Excel</button></div>
+      <p class="error" id="msg" role="alert"></p>
+    </form>
+    <div id="resumen"></div>
+  </div>
+</main>
+<script src="config.js"></script>
+<script src="minixlsx.js"></script>
+<script src="exportar.js"></script>
+<script src="descargar.js"></script>
+</body>
+</html>
