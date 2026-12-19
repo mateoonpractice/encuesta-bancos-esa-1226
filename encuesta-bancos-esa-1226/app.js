@@ -18,6 +18,7 @@
   let CUEST = null, IDX = {};
   let ent = null;            // entrevista en curso
   let actual = null;         // código de la pregunta en pantalla
+  let enInicio = false;      // true solo cuando se ve la pantalla de inicio
 
   // ---------- utilidades de DOM (solo textContent) ----------
   function el(tag, attrs = {}, ...hijos) {
@@ -76,7 +77,7 @@
         }
         guardarEnt(e);
       }
-    } finally { sincronizando = false; pintarRed(); if (!ent) inicio(); }
+    } finally { sincronizando = false; pintarRed(); if (enInicio) inicio(); }
   }
   function pendientes() { return idsEntrevistas().map(leerEnt).filter((e) => e && e.sync === "pendiente").length; }
   function pintarRed() {
@@ -90,7 +91,7 @@
 
   // ---------- pantallas ----------
   function inicio() {
-    ent = null; actual = null;
+    ent = null; actual = null; enInicio = true;
     const todas = idsEntrevistas().map(leerEnt).filter(Boolean).sort((a, b) => (b.inicio || "").localeCompare(a.inicio || ""));
     const abiertas = todas.filter((e) => e.abierta);
     const deHoy = todas.filter((e) => !e.abierta && e.inicio && fechaLocal(e.inicio) === hoy());
@@ -157,7 +158,7 @@
   }
 
   function mostrar(codigo) {
-    actual = codigo;
+    actual = codigo; enInicio = false;
     const q = IDX[codigo];
     const r = ent.respuestas;
     // autocompletados
@@ -329,7 +330,7 @@
   function terminar(estado) {
     ruta(CUEST, ent.respuestas);
     ent.estado = estado; ent.fin = new Date().toISOString(); ent.abierta = false; ent.sync = "pendiente"; delete ent.pila;
-    guardarEnt(ent); ent = null;
+    guardarEnt(ent); ent = null; enInicio = false;
     pantalla(el("div", { class: "tarjeta gracias" },
       el("p", { text: estado === "rechazo" ? "Entrevista registrada como rechazo." : CUEST.cierre }),
       el("div", { class: "fila", style: "justify-content:center" }, el("button", { class: "btn", onclick: nueva, text: "Nueva entrevista" }),
