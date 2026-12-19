@@ -1,5 +1,5 @@
 // Service worker: la app funciona sin conexión. Cambiar VERSION en cada publicación.
-const VERSION = "cx26-2026-12-19.1";
+const VERSION = "cx26-2026-12-19.2";
 const ARCHIVOS = ["./", "index.html", "estilos.css", "config.js", "motor.js", "app.js", "cuestionario.json", "manifest.webmanifest", "icono.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));

@@ -132,7 +132,7 @@
       hijos.push(el("ul", { class: "lista" }, abiertas.map((e) => {
         const descartar = el("button", { class: "btn peligro", text: "Descartar" });
         descartar.addEventListener("click", () => {
-          if (descartar.dataset.seguro) { e.abierta = false; e.estado = "incompleta"; guardarEnt(e); inicio(); }
+          if (descartar.dataset.seguro) { e.abierta = false; e.estado = "incompleta"; e.sync = "pendiente"; delete e.pila; guardarEnt(e); inicio(); sincronizar(); }
           else { descartar.dataset.seguro = "1"; descartar.textContent = "Toca otra vez para descartar"; }
         });
         return el("li", {}, el("span", { text: hora(e.inicio) + " · " + (Object.keys(e.respuestas).length) + " respuestas" }),
