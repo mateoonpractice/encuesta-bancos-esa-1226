@@ -43,7 +43,7 @@ function ruta(cuest, r) {
   const visibles = [];
   let fin = null;
   for (const q of cuest.preguntas) {
-    if (fin || !cumple(q.mostrar_si, r)) { limpiar(q, r); continue; }
+    if ((fin && !q.mostrar_al_terminar) || !cumple(q.mostrar_si, r)) { limpiar(q, r); continue; }
     if (r[q.codigo] !== undefined && (q.tipo === "unica" || q.tipo === "multiple")) {
       const ok = opcionesVisibles(q, r, cuest.listas, idx).map((o) => o.codigo);
       const v = lista(r, q.codigo).filter((x) => ok.includes(x));
@@ -53,7 +53,7 @@ function ruta(cuest, r) {
       if (t) for (const k of Object.keys(t)) if (!v.includes(k)) delete t[k];
     }
     visibles.push(q);
-    if (q.terminar_si && cumple(q.terminar_si, r)) fin = q.estado_si_termina || "terminada";
+    if (!fin && q.terminar_si && cumple(q.terminar_si, r)) fin = q.estado_si_termina || "terminada";
   }
   return { visibles, fin };
 }

@@ -54,3 +54,5 @@ input:focus,textarea:focus{outline:3px solid #9cc3ee;border-color:var(--azul2)}
 .gracias{text-align:center;padding:40px 20px}
 .gracias p{font-size:22px;font-weight:700}
 @media (max-width:520px){.pregunta{font-size:18px}.escala.cinco{grid-template-columns:1fr}}
+.logo{text-align:center;padding:8px 16px 110px}
+.logo img{max-width:60vw;height:auto;opacity:.9}

@@ -55,7 +55,9 @@
 
   function hojas(cuest, datos, zona, incluirPruebas) {
     const fecha = (iso) => (iso ? new Intl.DateTimeFormat("sv-SE", { timeZone: zona, dateStyle: "short", timeStyle: "medium" }).format(new Date(iso)) : "");
-    const ents = datos.entrevistas.filter((e) => incluirPruebas || !e.es_prueba);
+    const encQ = cuest.preguntas.find((q) => q.codigo === "ENC");
+    const nombreEnc = (e) => ((encQ && encQ.opciones.find((o) => o.codigo === e.respuestas.ENC)) || {}).etiqueta || e.encuestador || "";
+    const ents = datos.entrevistas.filter((e) => incluirPruebas || !e.es_prueba).map((e) => ({ ...e, encuestador: nombreEnc(e) }));
     const cols = columnas(cuest);
     const meta = ["ID", "ENCUESTADOR", "ESTADO", "ES_PRUEBA", "FECHA_INICIO", "FECHA_FIN", "DURACION_SEG", "VERSION", "DISPOSITIVO"];
     const metaFila = (e) => [e.id, e.encuestador, e.estado, e.es_prueba ? 1 : 0, fecha(e.inicio), fecha(e.fin),
@@ -75,7 +77,7 @@
     const avLugar = { nombre: "Avance por lugar", columnas: ["Lugar", "Completas", "Incompletas", "Rechazos", "Total"], anchos: [45, 12, 12, 12, 10],
       filas: tabla((e) => lugarEtq[e.respuestas.LUGAR] || "(sin lugar)") };
     const avEnc = { nombre: "Avance por encuestador", columnas: ["Encuestador", "Completas", "Incompletas", "Rechazos", "Total"], anchos: [30, 12, 12, 12, 10],
-      filas: tabla((e) => e.encuestador) };
+      filas: tabla((e) => e.encuestador || "(sin encuestador)") };
     const avDia = { nombre: "Avance por día", columnas: ["Día", "Completas", "Incompletas", "Rechazos", "Total"], anchos: [14, 12, 12, 12, 10],
       filas: tabla((e) => fecha(e.inicio).slice(0, 10)).sort((a, b) => String(a[0]).localeCompare(String(b[0]))) };
     return [base, etq, dicc, avLugar, avEnc, avDia];

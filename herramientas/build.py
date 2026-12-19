@@ -62,7 +62,7 @@ def ab(n,req): return {'casillas':n,'casillas_obligatorias':req}
 INTRO=('Muy buenos días/tardes. En SISTEMA FEDECRÉDITO nos interesa conocer la opinión de nuestros socios y clientes, ya que sus comentarios nos ayudan a mejorar continuamente nuestros productos y servicios, así como la experiencia que les brindamos.\n\n'
  'Por ello, agradeceríamos que nos brindara aproximadamente 15 minutos de su tiempo para participar en una breve entrevista, en la que le realizaremos algunas preguntas sobre su experiencia con nosotros.')
 
-add('LUGAR','Control de campo','unica','Lugar en el que se está encuestando',instruccion='Encuestador: seleccione el lugar (no se pregunta). Se recuerda entre entrevistas del día.',opciones_de_lista='ENTIDADES',buscador=True)
+add('LUGAR','Control de campo','unica','Lugar en el que se está encuestando',instruccion='Seleccione el lugar (no se pregunta). Se recuerda durante el día.',opciones_de_lista='ENTIDADES',buscador=True)
 add('ACEPTA','Introducción','unica','¿La persona acepta la entrevista?',texto_previo=INTRO,
     instruccion='Encuestador: si la persona acepta ser entrevistada, continúe. Si rechaza la entrevista, agradezca amablemente y termine.',
     opciones=[{'codigo':'1','etiqueta':'Sí, acepta'},{'codigo':'2','etiqueta':'No acepta'}],terminar_si=has('ACEPTA',2),estado_si_termina='rechazo')
@@ -146,9 +146,14 @@ add('P63','Demográficos','unica',opciones=opts('P63'))
 add('P64','Demográficos','unica',opciones=opts('P64'))
 add('P65','Demográficos','unica',opciones=opts('P65'))
 add('P66','Demográficos','unica','Género del encuestado',instruccion='Registre género por vista. No preguntar.',opciones=opts('P66'))
+ENCUESTADORES=['Saul Alexander Rios','Johana Vanessa Montalvo Sarmiento','Jessica Yamileth Osorio Pérez','Elba Noemy González Cruz',
+ 'Susana Perez Campos','Ana Blanca Guadalupe Ortiz Rivera','Lorena Guadalupe Salamanca Martinez','Diego Alejandro Perez Cea',
+ 'Dayra Marisol Calderón Ibáñez','Abel Alfonso Miranda Flores']
+add('ENC','Control de campo','unica','Encuestador',instruccion='Seleccione su nombre (no se pregunta). Se recuerda en este equipo.',
+    opciones=[{'codigo':str(i),'etiqueta':n} for i,n in enumerate(ENCUESTADORES,1)],ocultar_codigos=True,recordar=True,mostrar_al_terminar=True)
 
 for i,q in enumerate(Q,1): q['orden']=i
-doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-18.1','zona_horaria':'America/El_Salvador',
+doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-19.1','zona_horaria':'America/El_Salvador',
      'cierre':'¡Muchas gracias por su colaboración, que tenga un feliz día!','listas':{'ENTIDADES':ENTIDADES},'preguntas':Q}
 json.dump(doc,open(sys.argv[3],'w'),ensure_ascii=False,indent=1)
 print(len(Q),'preguntas')

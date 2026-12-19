@@ -14,9 +14,9 @@ const perfiles = {
        si: ["P7","P8","P13","P14","P16","P18","P19","P20","P21","P27","P28",...rango("P34","P38"),...rango("P51","P53"),"P53_3","P54","P55","P56","P57_2"],
        no: ["P9","P10","P11","P12","P15","P17","P22","P23","P24","P29","P30",...rango("P39","P50"),"P53_1","P53_2"] },
   D: { r: { ...base, P3: ["1","3","4","6"], P10: "1", P11: "1", P20: ["1"], P26: "2", P31A: ["2"], P31B: ["2"], P57: 6 },
-       si: ["P10","P11","P12","P19","P20","P22","P23","P24","P29","P30","P37","P38","P57_1"],
+       si: ["ENC","P10","P11","P12","P19","P20","P22","P23","P24","P29","P30","P37","P38","P57_1"],
        no: ["P7","P8","P9",...rango("P13","P18"),"P21","P27","P28","P34","P35","P36",...rango("P39","P56")] },
-  E: { r: { LUGAR: "38", ACEPTA: "2" }, si: ["LUGAR","ACEPTA"], no: todos.filter((c) => !["LUGAR","ACEPTA"].includes(c)), fin: "rechazo" },
+  E: { r: { LUGAR: "38", ACEPTA: "2" }, si: ["LUGAR","ACEPTA","ENC"], no: todos.filter((c) => !["LUGAR","ACEPTA","ENC"].includes(c)), fin: "rechazo" },
 };
 let fallas = 0;
 for (const [n, p] of Object.entries(perfiles)) {

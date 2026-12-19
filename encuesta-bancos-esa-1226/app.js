@@ -59,15 +59,14 @@
   }
   let sincronizando = false;
   async function sincronizar() {
-    const ses = leer("sesion");
-    if (!ses || sincronizando || !navigator.onLine) { pintarRed(); return; }
+    if (sincronizando || !navigator.onLine) { pintarRed(); return; }
     sincronizando = true;
     try {
       for (const id of idsEntrevistas()) {
         const e = leerEnt(id);
         if (!e || e.sync !== "pendiente") continue;
         try {
-          const estado = await rpc("guardar_entrevista", { p_pin: ses.pin, p_e: {
+          const estado = await rpc("guardar_entrevista", { p_e: {
             id: e.id, version: e.version, estado: e.estado, es_prueba: e.es_prueba, inicio: e.inicio, fin: e.fin,
             dispositivo: e.dispositivo, respuestas: e.respuestas } });
           e.sync = "ok"; e.estado_servidor = estado; delete e.error;
@@ -90,30 +89,8 @@
   setInterval(sincronizar, 60000);
 
   // ---------- pantallas ----------
-  function login(msg) {
-    const pin = el("input", { type: "password", inputmode: "numeric", autocomplete: "off", maxlength: "6", id: "pin", "aria-label": "PIN" });
-    const err = el("p", { class: "error", role: "alert", text: msg || "" });
-    const btn = el("button", { class: "btn", type: "submit", text: "Entrar" });
-    const form = el("form", { onsubmit: async (ev) => {
-      ev.preventDefault();
-      if (!/^\d{6}$/.test(pin.value)) { err.textContent = "El PIN tiene 6 dígitos."; return; }
-      btn.disabled = true; err.textContent = "";
-      try {
-        const r = await rpc("entrar", { p_pin: pin.value });
-        guardar("sesion", { pin: pin.value, nombre: r.nombre });
-        inicio(); sincronizar();
-      } catch (e) {
-        err.textContent = e.message === "pin_incorrecto" ? "PIN incorrecto." : "No hay conexión. Para entrar la primera vez necesita internet.";
-      } finally { btn.disabled = false; }
-    } }, el("label", { for: "pin", text: "PIN de encuestador" }), pin, err, el("div", { class: "fila" }, btn));
-    pantalla(el("div", { class: "tarjeta" }, el("h1", { text: "Ingreso de encuestador" }), form));
-    pin.focus();
-  }
-
   function inicio() {
     ent = null; actual = null;
-    const ses = leer("sesion");
-    if (!ses) return login();
     const todas = idsEntrevistas().map(leerEnt).filter(Boolean).sort((a, b) => (b.inicio || "").localeCompare(a.inicio || ""));
     const abiertas = todas.filter((e) => e.abierta);
     const deHoy = todas.filter((e) => !e.abierta && e.inicio && fechaLocal(e.inicio) === hoy());
@@ -122,7 +99,7 @@
       : el("span", { class: "pill pend", text: "Por enviar" });
     const etiquetaEstado = { completa: "Completa", incompleta: "Incompleta", rechazo: "Rechazo" };
     const hijos = [
-      el("h1", { text: "Hola, " + ses.nombre }),
+      el("h1", { text: "Entrevistas" }),
       el("div", { class: "fila" },
         el("button", { class: "btn", onclick: nueva, text: "Nueva entrevista" }),
         el("button", { class: "btn sec", onclick: sincronizar, text: "Enviar ahora" })),
@@ -143,10 +120,6 @@
     hijos.push(deHoy.length ? el("ul", { class: "lista" }, deHoy.map((e) =>
       el("li", {}, el("span", { text: hora(e.inicio) + " · " + etiquetaEstado[e.estado] + (e.es_prueba ? " (prueba)" : "") }), pill(e))))
       : el("p", { class: "cargando", text: "Todavía no hay entrevistas hoy." }));
-    hijos.push(el("div", { class: "fila", style: "margin-top:28px" }, el("button", { class: "btn sec", onclick: () => {
-      if (pendientes()) { alertaInline("Hay entrevistas por enviar. Conéctese a internet y toque «Enviar ahora» antes de salir."); return; }
-      borrar("sesion"); login();
-    }, text: "Cerrar sesión" })));
     hijos.push(el("p", { class: "error", id: "alerta", role: "alert" }));
     pantalla(el("div", { class: "tarjeta" }, hijos));
     pintarRed();
@@ -159,6 +132,8 @@
     ent = { id: uuid(), version: CUEST.version, estado: "incompleta", es_prueba: esPrueba(), inicio: new Date().toISOString(), fin: null,
             dispositivo: dispositivo(), respuestas: {}, pila: [], abierta: true, sync: "local" };
     if (lugar && lugar.fecha === hoy()) ent.respuestas.LUGAR = lugar.valor;
+    const enc = leer("enc");
+    if (enc) ent.respuestas.ENC = enc;
     guardarEnt(ent);
     mostrar(CUEST.preguntas[0].codigo);
   }
@@ -230,7 +205,7 @@
           const input = el("input", { type: tipo === "unica" ? "radio" : "checkbox", name: c, checked: marcada });
           input.addEventListener("change", () => { elegir(q, o, input.checked); repintar(); });
           const fila = el("label", { class: "op" + (marcada ? " marcada" : "") + (o.no_leer ? " noleer" : "") },
-            input, el("span", { class: "cod", text: o.codigo }), el("span", {}, o.etiqueta, o.no_leer ? el("span", { class: "tag", text: "NO LEER" }) : null));
+            input, el("span", { class: "cod", text: o.codigo, hidden: !!q.ocultar_codigos }), el("span", {}, o.etiqueta, o.no_leer ? el("span", { class: "tag", text: "NO LEER" }) : null));
           const extra = [];
           if (marcada && o.abre_texto) {
             const ta = el("input", { type: "text", value: txt[o.codigo] || "", "aria-label": o.abre_texto });
@@ -328,11 +303,11 @@
     const m = validar(q);
     if (m) { err.textContent = m; return; }
     if (actual === "LUGAR") guardar("lugar", { fecha: hoy(), valor: ent.respuestas.LUGAR });
+    if (actual === "ENC") guardar("enc", ent.respuestas.ENC);
     const { visibles, fin } = ruta(CUEST, ent.respuestas);
     const pos = visibles.findIndex((x) => x.codigo === actual);
     guardarEnt(ent);
-    if (fin === "rechazo") return terminar("rechazo");
-    if (pos === visibles.length - 1) return terminar("completa");
+    if (pos === visibles.length - 1) return terminar(fin || "completa");
     ent.pila.push(actual);
     guardarEnt(ent);
     mostrar(visibles[pos + 1].codigo);

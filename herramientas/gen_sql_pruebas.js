@@ -10,11 +10,11 @@ const perfiles = {
   E: { LUGAR: "38", ACEPTA: "2" },
 };
 const q = (s) => "'" + JSON.stringify(s).replace(/'/g, "''") + "'::jsonb";
-let n = 0; const id = () => `00000000-0000-4000-8000-${String(++n).padStart(12, "0")}`;
+const id = () => require("crypto").randomUUID();
 const env = (r, estado, extra = {}) => ({ id: id(), version: cuest.version, estado, es_prueba: true, inicio: "2026-12-18T10:00:00Z", fin: "2026-12-18T10:15:00Z", respuestas: r, ...extra });
 const out = [];
-const ok = (nombre, e, esperado) => out.push(`select '${nombre}' caso, public.guardar_entrevista('123456', ${q(e)}) = '${esperado}' as ok;`);
-const malo = (nombre, e, error) => out.push(`do $$ begin perform public.guardar_entrevista('123456', ${q(e)}); raise exception 'NO FALLÓ: ${nombre}'; exception when others then if sqlerrm not like '${error}%' then raise exception '${nombre}: esperaba ${error}, dio %', sqlerrm; end if; end $$; select '${nombre}' caso, true as ok;`);
+const ok = (nombre, e, esperado) => out.push(`select '${nombre}' caso, public.guardar_entrevista(${q(e)}) = '${esperado}' as ok;`);
+const malo = (nombre, e, error) => out.push(`do $$ begin perform public.guardar_entrevista(${q(e)}); raise exception 'NO FALLÓ: ${nombre}'; exception when others then if sqlerrm not like '${error}%' then raise exception '${nombre}: esperaba ${error}, dio %', sqlerrm; end if; end $$; select '${nombre}' caso, true as ok;`);
 const R = {};
 for (const [k, p] of Object.entries(perfiles)) { R[k] = autollenar(cuest, p).r; ok("perfil " + k, env(R[k], k === "E" ? "rechazo" : "completa"), k === "E" ? "rechazo" : "completa"); }
 // Parcial y luego completa con el mismo id (idempotencia)
@@ -33,6 +33,7 @@ malo("teléfono con letras", env({ ...R.B, TEL: "7000abcd" }, "completa"), "tele
 malo("P2 no marcada en P1", env({ ...R.B, P2: "5" }, "completa"), "opcion_invalida: P2");
 malo("pregunta inventada", env({ ...R.B, PX: "1" }, "completa"), "pregunta_desconocida");
 malo("rechazo con respuestas", env({ ...R.E, P1: ["1"] }, "rechazo"), "respuesta_en_pregunta_oculta: P1");
-malo("PIN incorrecto", null, "pin_incorrecto");
-out[out.length - 1] = out[out.length - 1].replace("guardar_entrevista('123456'", "guardar_entrevista('000000'");
+malo("rechazo sin encuestador", env({ LUGAR: "38", ACEPTA: "2" }, "rechazo"), "falta_respuesta: ENC");
+malo("encuestador inexistente", env({ ...R.B, ENC: "11" }, "completa"), "opcion_invalida: ENC");
+malo("estado inválido", env(R.B, "terminada"), "estado_invalido");
 console.log(out.join("\n"));

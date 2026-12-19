@@ -1,6 +1,6 @@
 {
  "estudio": "Customer Experience SISTEMA FEDECRÉDITO 2026",
- "version": "2026-12-18.1",
+ "version": "2026-12-19.1",
  "zona_horaria": "America/El_Salvador",
  "cierre": "¡Muchas gracias por su colaboración, que tenga un feliz día!",
  "listas": {
@@ -246,7 +246,7 @@
    "tipo": "unica",
    "titulo": "Lugar en el que se está encuestando",
    "obligatoria": true,
-   "instruccion": "Encuestador: seleccione el lugar (no se pregunta). Se recuerda entre entrevistas del día.",
+   "instruccion": "Seleccione el lugar (no se pregunta). Se recuerda durante el día.",
    "opciones_de_lista": "ENTIDADES",
    "buscador": true,
    "orden": 1
@@ -2953,6 +2953,60 @@
     }
    ],
    "orden": 76
+  },
+  {
+   "codigo": "ENC",
+   "seccion": "Control de campo",
+   "tipo": "unica",
+   "titulo": "Encuestador",
+   "obligatoria": true,
+   "instruccion": "Seleccione su nombre (no se pregunta). Se recuerda en este equipo.",
+   "opciones": [
+    {
+     "codigo": "1",
+     "etiqueta": "Saul Alexander Rios"
+    },
+    {
+     "codigo": "2",
+     "etiqueta": "Johana Vanessa Montalvo Sarmiento"
+    },
+    {
+     "codigo": "3",
+     "etiqueta": "Jessica Yamileth Osorio Pérez"
+    },
+    {
+     "codigo": "4",
+     "etiqueta": "Elba Noemy González Cruz"
+    },
+    {
+     "codigo": "5",
+     "etiqueta": "Susana Perez Campos"
+    },
+    {
+     "codigo": "6",
+     "etiqueta": "Ana Blanca Guadalupe Ortiz Rivera"
+    },
+    {
+     "codigo": "7",
+     "etiqueta": "Lorena Guadalupe Salamanca Martinez"
+    },
+    {
+     "codigo": "8",
+     "etiqueta": "Diego Alejandro Perez Cea"
+    },
+    {
+     "codigo": "9",
+     "etiqueta": "Dayra Marisol Calderón Ibáñez"
+    },
+    {
+     "codigo": "10",
+     "etiqueta": "Abel Alfonso Miranda Flores"
+    }
+   ],
+   "ocultar_codigos": true,
+   "recordar": true,
+   "mostrar_al_terminar": true,
+   "orden": 77
   }
  ]
 }
