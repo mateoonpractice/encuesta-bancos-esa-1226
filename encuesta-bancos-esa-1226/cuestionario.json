@@ -1,6 +1,6 @@
 {
  "estudio": "Customer Experience SISTEMA FEDECRÉDITO 2026",
- "version": "2026-12-19.1",
+ "version": "2026-12-19.2",
  "zona_horaria": "America/El_Salvador",
  "cierre": "¡Muchas gracias por su colaboración, que tenga un feliz día!",
  "listas": {
@@ -2774,7 +2774,7 @@
    "seccion": "Demográficos",
    "tipo": "telefono",
    "titulo": "Número de teléfono del encuestado",
-   "obligatoria": true,
+   "obligatoria": false,
    "texto_previo": "Para finalizar, nos gustaría conocer algunos datos generales.",
    "validacion": {
     "regex": "^\\d{4}-?\\d{4}$",
@@ -3001,6 +3001,11 @@
     {
      "codigo": "10",
      "etiqueta": "Abel Alfonso Miranda Flores"
+    },
+    {
+     "codigo": "11",
+     "etiqueta": "Otros",
+     "abre_texto": "Escriba el nombre del encuestador"
     }
    ],
    "ocultar_codigos": true,

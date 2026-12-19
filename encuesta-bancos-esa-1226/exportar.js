@@ -56,7 +56,11 @@
   function hojas(cuest, datos, zona, incluirPruebas) {
     const fecha = (iso) => (iso ? new Intl.DateTimeFormat("sv-SE", { timeZone: zona, dateStyle: "short", timeStyle: "medium" }).format(new Date(iso)) : "");
     const encQ = cuest.preguntas.find((q) => q.codigo === "ENC");
-    const nombreEnc = (e) => ((encQ && encQ.opciones.find((o) => o.codigo === e.respuestas.ENC)) || {}).etiqueta || e.encuestador || "";
+    const nombreEnc = (e) => {
+      const o = encQ && encQ.opciones.find((x) => x.codigo === e.respuestas.ENC);
+      if (o && o.abre_texto) return "Otros: " + (((e.respuestas.ENC__txt || {})[o.codigo]) || "");
+      return (o || {}).etiqueta || e.encuestador || "";
+    };
     const ents = datos.entrevistas.filter((e) => incluirPruebas || !e.es_prueba).map((e) => ({ ...e, encuestador: nombreEnc(e) }));
     const cols = columnas(cuest);
     const meta = ["ID", "ENCUESTADOR", "ESTADO", "ES_PRUEBA", "FECHA_INICIO", "FECHA_FIN", "DURACION_SEG", "VERSION", "DISPOSITIVO"];

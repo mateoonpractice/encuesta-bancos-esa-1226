@@ -140,7 +140,7 @@ add('P59','Customer Experience: CES institucional','abierta','¿Cuál es la prin
 add('P60','Customer Experience: Lealtad institucional','escala',escala={'min':1,'max':5,'etiquetas':['Nada probable','Poco probable','Indeciso','Probable','Muy probable']})
 add('P61','Recomendaciones','abierta',**ab(3,1))
 add('TEL','Demográficos','telefono','Número de teléfono del encuestado',texto_previo='Para finalizar, nos gustaría conocer algunos datos generales.',
-    validacion={'regex':'^\\d{4}-?\\d{4}$','mensaje':'Ingrese un número de teléfono de 8 dígitos (solo números)','normalizar':'quitar_guion'})
+    validacion={'regex':'^\\d{4}-?\\d{4}$','mensaje':'Ingrese un número de teléfono de 8 dígitos (solo números)','normalizar':'quitar_guion'},obligatoria=False)
 add('P62','Demográficos','texto','Nombre completo')
 add('P63','Demográficos','unica',opciones=opts('P63'))
 add('P64','Demográficos','unica',opciones=opts('P64'))
@@ -150,10 +150,10 @@ ENCUESTADORES=['Saul Alexander Rios','Johana Vanessa Montalvo Sarmiento','Jessic
  'Susana Perez Campos','Ana Blanca Guadalupe Ortiz Rivera','Lorena Guadalupe Salamanca Martinez','Diego Alejandro Perez Cea',
  'Dayra Marisol Calderón Ibáñez','Abel Alfonso Miranda Flores']
 add('ENC','Control de campo','unica','Encuestador',instruccion='Seleccione su nombre (no se pregunta). Se recuerda en este equipo.',
-    opciones=[{'codigo':str(i),'etiqueta':n} for i,n in enumerate(ENCUESTADORES,1)],ocultar_codigos=True,recordar=True,mostrar_al_terminar=True)
+    opciones=[{'codigo':str(i),'etiqueta':n} for i,n in enumerate(ENCUESTADORES,1)]+[{'codigo':'11','etiqueta':'Otros','abre_texto':'Escriba el nombre del encuestador'}],ocultar_codigos=True,recordar=True,mostrar_al_terminar=True)
 
 for i,q in enumerate(Q,1): q['orden']=i
-doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-19.1','zona_horaria':'America/El_Salvador',
+doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-19.2','zona_horaria':'America/El_Salvador',
      'cierre':'¡Muchas gracias por su colaboración, que tenga un feliz día!','listas':{'ENTIDADES':ENTIDADES},'preguntas':Q}
 json.dump(doc,open(sys.argv[3],'w'),ensure_ascii=False,indent=1)
 print(len(Q),'preguntas')

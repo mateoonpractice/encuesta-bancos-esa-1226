@@ -133,7 +133,8 @@
             dispositivo: dispositivo(), respuestas: {}, pila: [], abierta: true, sync: "local" };
     if (lugar && lugar.fecha === hoy()) ent.respuestas.LUGAR = lugar.valor;
     const enc = leer("enc");
-    if (enc) ent.respuestas.ENC = enc;
+    if (enc && typeof enc === "object") { ent.respuestas.ENC = enc.v; if (enc.txt) ent.respuestas.ENC__txt = { [enc.v]: enc.txt }; }
+    else if (enc) ent.respuestas.ENC = enc;
     guardarEnt(ent);
     mostrar(CUEST.preguntas[0].codigo);
   }
@@ -290,6 +291,7 @@
         return null;
       }
       case "telefono": {
+        if (!(v || "").trim() && q.obligatoria === false) { delete r[c]; return null; }
         if (!/^\d{4}-?\d{4}$/.test((v || "").trim())) return "Ingrese un número de teléfono de 8 dígitos (solo números).";
         r[c] = v.trim().replace("-", ""); return null;
       }
@@ -303,7 +305,7 @@
     const m = validar(q);
     if (m) { err.textContent = m; return; }
     if (actual === "LUGAR") guardar("lugar", { fecha: hoy(), valor: ent.respuestas.LUGAR });
-    if (actual === "ENC") guardar("enc", ent.respuestas.ENC);
+    if (actual === "ENC") guardar("enc", { v: ent.respuestas.ENC, txt: (ent.respuestas.ENC__txt || {})[ent.respuestas.ENC] || "" });
     const { visibles, fin } = ruta(CUEST, ent.respuestas);
     const pos = visibles.findIndex((x) => x.codigo === actual);
     guardarEnt(ent);

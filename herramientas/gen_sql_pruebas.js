@@ -22,6 +22,8 @@ const parcial = env({ LUGAR: "38", ACEPTA: "1", P1: ["38"] }, "incompleta");
 ok("parcial", parcial, "incompleta");
 ok("misma entrevista completada", { ...parcial, estado: "completa", respuestas: R.B }, "completa");
 ok("reenvío de completa", { ...parcial, estado: "completa", respuestas: R.B }, "completa");
+ok("sin teléfono (opcional)", env((({ TEL, ...x }) => x)(R.B), "completa"), "completa");
+ok("encuestador Otros con nombre", env({ ...R.B, ENC: "11", ENC__txt: { 11: "María Pérez" } }, "completa"), "completa");
 // Casos que deben fallar
 malo("respuesta fantasma P8 con Ahorro", env({ ...R.A, P8: ["1"] }, "completa"), "respuesta_en_pregunta_oculta: P8");
 malo("excluyente combinada P8", env({ ...R.B, P8: ["1", "6"] }, "completa"), "opcion_invalida: P8");
@@ -34,6 +36,7 @@ malo("P2 no marcada en P1", env({ ...R.B, P2: "5" }, "completa"), "opcion_invali
 malo("pregunta inventada", env({ ...R.B, PX: "1" }, "completa"), "pregunta_desconocida");
 malo("rechazo con respuestas", env({ ...R.E, P1: ["1"] }, "rechazo"), "respuesta_en_pregunta_oculta: P1");
 malo("rechazo sin encuestador", env({ LUGAR: "38", ACEPTA: "2" }, "rechazo"), "falta_respuesta: ENC");
-malo("encuestador inexistente", env({ ...R.B, ENC: "11" }, "completa"), "opcion_invalida: ENC");
+malo("encuestador inexistente", env({ ...R.B, ENC: "12" }, "completa"), "opcion_invalida: ENC");
+malo("encuestador Otros sin nombre", env({ ...R.B, ENC: "11" }, "completa"), "falta_texto: ENC_11");
 malo("estado inválido", env(R.B, "terminada"), "estado_invalido");
 console.log(out.join("\n"));
