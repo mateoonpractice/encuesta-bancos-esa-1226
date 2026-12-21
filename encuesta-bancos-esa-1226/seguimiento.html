@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Seguimiento de campo · Customer Experience 2026</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="seguimiento.css">
+</head>
+<body>
+<header class="barra"><div class="marca">Customer Experience 2026 · Seguimiento de campo</div></header>
+<main class="ancha">
+  <p class="cargando" id="cargando">Cargando…</p>
+  <p class="error" id="msg" role="alert"></p>
+  <div id="panel" hidden>
+    <div class="controles">
+      <label>Día <select id="dia"></select></label>
+      <label>Entidad según <select id="campo">
+        <option value="lugar">Lugar donde se encuestó</option>
+        <option value="principal">Entidad principal del cliente (P2)</option>
+      </select></label>
+      <span class="hora" id="hora"></span>
+      <button class="btn sec" id="actualizar" type="button">Actualizar</button>
+    </div>
+    <section class="cifras" id="cifras" aria-live="polite"></section>
+    <div class="dos">
+      <section class="tarjeta"><h1>Por entidad</h1>
+        <p class="nota" id="nota-entidad"></p>
+        <div class="tabla" id="entidad"></div>
+        <label class="check"><input id="ceros" type="checkbox"> Mostrar entidades sin encuestas</label>
+      </section>
+      <section class="tarjeta"><h1>Por persona</h1>
+        <p class="nota">Encuestador que hizo la entrevista. Las incompletas suelen salir sin encuestador porque el nombre se marca al final.</p>
+        <div class="tabla" id="persona"></div>
+      </section>
+      <section class="tarjeta"><h1>Completas por persona y entidad</h1><div class="tabla" id="cruce"></div></section>
+      <section class="tarjeta"><h1>Por día</h1><div class="tabla" id="porDia"></div></section>
+    </div>
+  </div>
+</main>
+<footer class="logo"><img src="logo-marketing-plus.png" alt="Marketing Plus · customer intelligence" width="210" height="28"></footer>
+<script src="config.js"></script>
+<script src="avance.js"></script>
+<script src="seguimiento.js"></script>
+</body>
+</html>
