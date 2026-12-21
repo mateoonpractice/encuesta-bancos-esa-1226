@@ -53,17 +53,15 @@
     return cols;
   }
 
-  // Nombre del encuestador (pregunta ENC); en "Otros" incluye el nombre escrito.
-  function nombreEncuestador(cuest, e) {
-    const encQ = cuest.preguntas.find((q) => q.codigo === "ENC");
-    const o = encQ && encQ.opciones.find((x) => x.codigo === e.respuestas.ENC);
-    if (o && o.abre_texto) return "Otros: " + (((e.respuestas.ENC__txt || {})[o.codigo]) || "");
-    return (o || {}).etiqueta || e.encuestador || "";
-  }
-
   function hojas(cuest, datos, zona, incluirPruebas) {
     const fecha = (iso) => (iso ? new Intl.DateTimeFormat("sv-SE", { timeZone: zona, dateStyle: "short", timeStyle: "medium" }).format(new Date(iso)) : "");
-    const ents = datos.entrevistas.filter((e) => incluirPruebas || !e.es_prueba).map((e) => ({ ...e, encuestador: nombreEncuestador(cuest, e) }));
+    const encQ = cuest.preguntas.find((q) => q.codigo === "ENC");
+    const nombreEnc = (e) => {
+      const o = encQ && encQ.opciones.find((x) => x.codigo === e.respuestas.ENC);
+      if (o && o.abre_texto) return "Otros: " + (((e.respuestas.ENC__txt || {})[o.codigo]) || "");
+      return (o || {}).etiqueta || e.encuestador || "";
+    };
+    const ents = datos.entrevistas.filter((e) => incluirPruebas || !e.es_prueba).map((e) => ({ ...e, encuestador: nombreEnc(e) }));
     const cols = columnas(cuest);
     const meta = ["ID", "ENCUESTADOR", "ESTADO", "ES_PRUEBA", "FECHA_INICIO", "FECHA_FIN", "DURACION_SEG", "VERSION", "DISPOSITIVO"];
     const metaFila = (e) => [e.id, e.encuestador, e.estado, e.es_prueba ? 1 : 0, fecha(e.inicio), fecha(e.fin),
@@ -88,7 +86,7 @@
       filas: tabla((e) => fecha(e.inicio).slice(0, 10)).sort((a, b) => String(a[0]).localeCompare(String(b[0]))) };
     return [base, etq, dicc, avLugar, avEnc, avDia];
   }
-  const api = { hojas, columnas, nombreEncuestador };
+  const api = { hojas, columnas };
   if (typeof module !== "undefined") module.exports = api;
   if (typeof window !== "undefined") window.Exportar = api;
 })();

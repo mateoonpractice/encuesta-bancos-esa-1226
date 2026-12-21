@@ -12,12 +12,7 @@
 <body>
 <header class="barra"><div class="marca">Customer Experience 2026 · Seguimiento de campo</div></header>
 <main class="ancha">
-  <form id="f" class="tarjeta entrada">
-    <h1>Ver avance</h1>
-    <label for="clave">Clave de descarga</label>
-    <input id="clave" type="password" autocomplete="current-password" required>
-    <div class="fila"><button class="btn" id="btn" type="submit">Entrar</button></div>
-  </form>
+  <p class="cargando" id="cargando">Cargando…</p>
   <p class="error" id="msg" role="alert"></p>
   <div id="panel" hidden>
     <div class="controles">
@@ -26,7 +21,6 @@
         <option value="lugar">Lugar donde se encuestó</option>
         <option value="principal">Entidad principal del cliente (P2)</option>
       </select></label>
-      <label class="check"><input id="pruebas" type="checkbox"> Incluir pruebas</label>
       <span class="hora" id="hora"></span>
       <button class="btn sec" id="actualizar" type="button">Actualizar</button>
     </div>
@@ -48,7 +42,6 @@
 </main>
 <footer class="logo"><img src="logo-marketing-plus.png" alt="Marketing Plus · customer intelligence" width="210" height="28"></footer>
 <script src="config.js"></script>
-<script src="exportar.js"></script>
 <script src="avance.js"></script>
 <script src="seguimiento.js"></script>
 </body>

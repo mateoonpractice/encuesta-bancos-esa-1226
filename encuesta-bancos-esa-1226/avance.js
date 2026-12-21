@@ -1,23 +1,19 @@
 /* Conteos para el seguimiento de campo. Sin dependencias del DOM. */
 (() => {
   "use strict";
-  const { nombreEncuestador } = typeof module !== "undefined" ? require("./exportar.js") : window.Exportar;
   const SIN_ENTIDAD = "(sin entidad)", SIN_PERSONA = "(sin encuestador)";
 
-  // Deja solo lo necesario para contar: ni teléfonos ni respuestas quedan en la página.
-  function resumir(cuest, entrevistas, zona) {
-    const f = new Intl.DateTimeFormat("sv-SE", { timeZone: zona });
-    const etq = Object.fromEntries(cuest.listas.ENTIDADES.map((x) => [x.codigo, x.etiqueta]));
-    return entrevistas.map((e) => ({
-      estado: e.estado, es_prueba: e.es_prueba, dia: e.inicio ? f.format(new Date(e.inicio)) : "",
-      lugar: etq[e.respuestas.LUGAR] || SIN_ENTIDAD, principal: etq[e.respuestas.P2] || SIN_ENTIDAD,
-      persona: nombreEncuestador(cuest, e).trim() || SIN_PERSONA,
-    }));
+  // Pone nombres a los conteos de avance_campo(): [{ estado, dia, lugar, p2, enc, n }].
+  function resumir(cuest, conteos) {
+    const mapa = (ops) => Object.fromEntries(ops.map((x) => [x.codigo, x.etiqueta]));
+    const ent = mapa(cuest.listas.ENTIDADES), enc = mapa(cuest.preguntas.find((q) => q.codigo === "ENC").opciones);
+    return conteos.map((c) => ({ estado: c.estado, dia: c.dia, n: c.n, lugar: ent[c.lugar] || SIN_ENTIDAD,
+      principal: ent[c.p2] || SIN_ENTIDAD, persona: enc[c.enc] || SIN_PERSONA }));
   }
 
   function totales(filas) {
     const t = { completa: 0, incompleta: 0, rechazo: 0 };
-    for (const x of filas) t[x.estado]++;
+    for (const x of filas) t[x.estado] += x.n;
     return t;
   }
 

@@ -2,7 +2,6 @@
   "use strict";
   const C = window.CONFIG, A = window.Avance;
   const $ = (id) => document.getElementById(id);
-  const LLAVE = C.PREFIJO + "clave";   // la misma que usa descargar.html
   let cuest = null, filas = [];
 
   const nodo = (tag, clase, texto) => {
@@ -14,28 +13,22 @@
   const hoy = () => new Intl.DateTimeFormat("sv-SE", { timeZone: C.ZONA }).format(new Date());
   const diaTexto = (d) => (d ? d.split("-").reverse().join("/") : "(sin fecha)");
 
-  async function cargar(clave) {
-    $("btn").disabled = $("actualizar").disabled = true;
+  async function cargar() {
+    $("actualizar").disabled = true;
     $("msg").textContent = "";
     try {
-      const r = await fetch(C.SUPABASE_URL + "/rest/v1/rpc/exportar_entrevistas", {
-        method: "POST", headers: { apikey: C.SUPABASE_KEY, "Content-Type": "application/json" }, body: JSON.stringify({ p_clave: clave }) });
-      const datos = await r.json().catch(() => null);
-      if (!r.ok || !datos) {
-        const mala = datos && datos.message === "clave_incorrecta";
-        if (mala) { sessionStorage.removeItem(LLAVE); $("panel").hidden = true; $("f").hidden = false; }
-        throw new Error(mala ? "Clave incorrecta." : "No se pudo cargar el avance. Intente de nuevo.");
-      }
+      const r = await fetch(C.SUPABASE_URL + "/rest/v1/rpc/avance_campo", {
+        method: "POST", headers: { apikey: C.SUPABASE_KEY, "Content-Type": "application/json" }, body: "{}" });
+      if (!r.ok) throw new Error("No se pudo cargar el avance. Intente de nuevo.");
+      const conteos = await r.json();
       cuest = cuest || await (await fetch("cuestionario.json", { cache: "no-cache" })).json();
-      filas = A.resumir(cuest, datos.entrevistas, C.ZONA);
-      sessionStorage.setItem(LLAVE, clave);
-      $("clave").value = "";
-      $("f").hidden = true; $("panel").hidden = false;
+      filas = A.resumir(cuest, conteos);
+      $("panel").hidden = false;
       $("hora").textContent = "Actualizado " + new Intl.DateTimeFormat("es-SV", { timeZone: C.ZONA, hour: "numeric", minute: "2-digit" }).format(new Date());
       pintar();
     } catch (e) {
-      $("msg").textContent = e instanceof TypeError ? "Sin conexión." : e.message;
-    } finally { $("btn").disabled = $("actualizar").disabled = false; }
+      $("msg").textContent = e instanceof TypeError ? "Sin conexión. Recargue la página para intentar de nuevo." : e.message;
+    } finally { $("cargando").hidden = true; $("actualizar").disabled = false; }
   }
 
   // columnas: [{ titulo, valor(fila), num?, fuerte?, barra? }]
@@ -60,17 +53,16 @@
   }
 
   function pintar() {
-    const base = filas.filter((x) => $("pruebas").checked || !x.es_prueba);
     const elegido = $("dia").value;
-    const dias = [...new Set([hoy(), ...base.map((x) => x.dia).filter(Boolean)])].sort().reverse();
+    const dias = [...new Set([hoy(), ...filas.map((x) => x.dia).filter(Boolean)])].sort().reverse();
     $("dia").replaceChildren(new Option("Todos los días", ""), ...dias.map((d) => new Option(diaTexto(d) + (d === hoy() ? " (hoy)" : ""), d)));
     $("dia").value = dias.includes(elegido) ? elegido : "";
     const dia = $("dia").value, campo = $("campo").value;
-    const xs = base.filter((x) => !dia || x.dia === dia);
+    const xs = filas.filter((x) => !dia || x.dia === dia);
     const t = A.totales(xs);
 
     const cifras = [["Completas", t.completa],
-      dia ? ["Entidades con completas", A.agrupar(xs, campo).filter((g) => g.completa).length] : ["Completas hoy", A.totales(base.filter((x) => x.dia === hoy())).completa],
+      dia ? ["Entidades con completas", A.agrupar(xs, campo).filter((g) => g.completa).length] : ["Completas hoy", A.totales(filas.filter((x) => x.dia === hoy())).completa],
       ["Incompletas", t.incompleta], ["Rechazos", t.rechazo]];
     $("cifras").replaceChildren(...cifras.map(([n, v]) => { const d = nodo("div", "cifra"); d.append(nodo("span", "", n), nodo("b", "", v)); return d; }));
 
@@ -92,9 +84,7 @@
     tabla("porDia", conteo("Día", (d) => diaTexto(d.nombre)), A.agrupar(xs, "dia").sort((a, b) => b.nombre.localeCompare(a.nombre)), pie);
   }
 
-  $("f").addEventListener("submit", (ev) => { ev.preventDefault(); cargar($("clave").value); });
-  $("actualizar").addEventListener("click", () => cargar(sessionStorage.getItem(LLAVE)));
-  for (const id of ["dia", "campo", "pruebas", "ceros"]) $(id).addEventListener("change", pintar);
-  const guardada = sessionStorage.getItem(LLAVE);
-  if (guardada) cargar(guardada);
+  $("actualizar").addEventListener("click", cargar);
+  for (const id of ["dia", "campo", "ceros"]) $(id).addEventListener("change", pintar);
+  cargar();
 })();
