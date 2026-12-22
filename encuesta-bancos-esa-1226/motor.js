@@ -43,6 +43,7 @@ function ruta(cuest, r) {
   const visibles = [];
   let fin = null;
   for (const q of cuest.preguntas) {
+    if (q.retirada && !fin) continue;   // ya no se pregunta; conserva lo que se haya respondido antes
     if ((fin && !q.mostrar_al_terminar) || !cumple(q.mostrar_si, r)) { limpiar(q, r); continue; }
     if (r[q.codigo] !== undefined && (q.tipo === "unica" || q.tipo === "multiple")) {
       const ok = opcionesVisibles(q, r, cuest.listas, idx).map((o) => o.codigo);

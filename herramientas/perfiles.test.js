@@ -33,6 +33,10 @@ for (const [n, p] of Object.entries(perfiles)) {
 const r = { ...perfiles.B.r, P7: ["x"], P9: ["8"], P9__txt: { 8: "algo" } };
 r.P3 = ["1", "5"]; ruta(cuest, r);
 if (r.P7 || r.P8 || r.P9 || r.P9__txt) { console.log("Limpieza falló"); fallas++; }
+// Preguntas retiradas (TEL, P62): no se muestran, pero no se borra lo ya respondido
+const ret = { ...perfiles.B.r, TEL: "70000000", P62: "PRUEBA" };
+const visRet = ruta(cuest, ret).visibles.map((q) => q.codigo);
+if (visRet.includes("TEL") || visRet.includes("P62") || ret.TEL !== "70000000" || ret.P62 !== "PRUEBA") { console.log("Retiradas falló"); fallas++; }
 // P23 oculta lo marcado en P22; P2 = marcadas en P1; P31B desde P31A
 const { opcionesVisibles } = require("../encuesta-bancos-esa-1226/motor.js");
 const idx = Object.fromEntries(cuest.preguntas.map((q) => [q.codigo, q]));

@@ -1,6 +1,6 @@
 {
  "estudio": "Customer Experience SISTEMA FEDECRÉDITO 2026",
- "version": "2026-12-19.2",
+ "version": "2026-12-22.1",
  "zona_horaria": "America/El_Salvador",
  "cierre": "¡Muchas gracias por su colaboración, que tenga un feliz día!",
  "listas": {
@@ -2775,21 +2775,22 @@
    "tipo": "telefono",
    "titulo": "Número de teléfono del encuestado",
    "obligatoria": false,
-   "texto_previo": "Para finalizar, nos gustaría conocer algunos datos generales.",
    "validacion": {
     "regex": "^\\d{4}-?\\d{4}$",
     "mensaje": "Ingrese un número de teléfono de 8 dígitos (solo números)",
     "normalizar": "quitar_guion"
    },
-   "orden": 71
+   "orden": 71,
+   "retirada": true
   },
   {
    "codigo": "P62",
    "seccion": "Demográficos",
    "tipo": "texto",
    "titulo": "Nombre completo",
-   "obligatoria": true,
-   "orden": 72
+   "obligatoria": false,
+   "orden": 72,
+   "retirada": true
   },
   {
    "codigo": "P63",
@@ -2823,7 +2824,8 @@
      "etiqueta": "61 años o más"
     }
    ],
-   "orden": 73
+   "orden": 73,
+   "texto_previo": "Para finalizar, nos gustaría conocer algunos datos generales."
   },
   {
    "codigo": "P64",

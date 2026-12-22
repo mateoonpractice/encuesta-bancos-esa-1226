@@ -141,6 +141,9 @@
   }
   function continuar(id) {
     ent = leerEnt(id);
+    // Entrevista empezada con una versión anterior: se termina y se valida con la actual.
+    ent.version = CUEST.version;
+    for (const q of CUEST.preguntas) if (q.retirada && ent.respuestas[q.codigo] !== undefined && validar(q)) delete ent.respuestas[q.codigo];
     const { visibles } = ruta(CUEST, ent.respuestas);
     const sig = visibles.find((q) => ent.respuestas[q.codigo] === undefined) || visibles[visibles.length - 1];
     ent.pila = visibles.slice(0, visibles.indexOf(sig)).map((q) => q.codigo);

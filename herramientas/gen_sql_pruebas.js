@@ -23,6 +23,7 @@ ok("parcial", parcial, "incompleta");
 ok("misma entrevista completada", { ...parcial, estado: "completa", respuestas: R.B }, "completa");
 ok("reenvío de completa", { ...parcial, estado: "completa", respuestas: R.B }, "completa");
 ok("sin teléfono (opcional)", env((({ TEL, ...x }) => x)(R.B), "completa"), "completa");
+ok("con teléfono y nombre de antes (retiradas)", env({ ...R.B, TEL: "70000000", P62: "PRUEBA" }, "completa"), "completa");
 ok("encuestador Otros con nombre", env({ ...R.B, ENC: "11", ENC__txt: { 11: "María Pérez" } }, "completa"), "completa");
 // Casos que deben fallar
 malo("respuesta fantasma P8 con Ahorro", env({ ...R.A, P8: ["1"] }, "completa"), "respuesta_en_pregunta_oculta: P8");
