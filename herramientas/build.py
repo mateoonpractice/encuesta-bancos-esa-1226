@@ -139,10 +139,10 @@ add('P59','Customer Experience: CES institucional','abierta','¿Cuál es la prin
     piping={'{P58}':{'1':'fue difícil','2':'fue difícil','3':'no fue ni fácil ni difícil','4':'fue fácil','5':'fue fácil'}},**ab(3,1))
 add('P60','Customer Experience: Lealtad institucional','escala',escala={'min':1,'max':5,'etiquetas':['Nada probable','Poco probable','Indeciso','Probable','Muy probable']})
 add('P61','Recomendaciones','abierta',**ab(3,1))
-add('TEL','Demográficos','telefono','Número de teléfono del encuestado',texto_previo='Para finalizar, nos gustaría conocer algunos datos generales.',
-    validacion={'regex':'^\\d{4}-?\\d{4}$','mensaje':'Ingrese un número de teléfono de 8 dígitos (solo números)','normalizar':'quitar_guion'},obligatoria=False)
-add('P62','Demográficos','texto','Nombre completo')
-add('P63','Demográficos','unica',opciones=opts('P63'))
+add('TEL','Demográficos','telefono','Número de teléfono del encuestado',
+    validacion={'regex':'^\\d{4}-?\\d{4}$','mensaje':'Ingrese un número de teléfono de 8 dígitos (solo números)','normalizar':'quitar_guion'},obligatoria=False,retirada=True)
+add('P62','Demográficos','texto','Nombre completo',obligatoria=False,retirada=True)
+add('P63','Demográficos','unica',texto_previo='Para finalizar, nos gustaría conocer algunos datos generales.',opciones=opts('P63'))
 add('P64','Demográficos','unica',opciones=opts('P64'))
 add('P65','Demográficos','unica',opciones=opts('P65'))
 add('P66','Demográficos','unica','Género del encuestado',instruccion='Registre género por vista. No preguntar.',opciones=opts('P66'))
@@ -153,7 +153,7 @@ add('ENC','Control de campo','unica','Encuestador',instruccion='Seleccione su no
     opciones=[{'codigo':str(i),'etiqueta':n} for i,n in enumerate(ENCUESTADORES,1)]+[{'codigo':'11','etiqueta':'Otros','abre_texto':'Escriba el nombre del encuestador'}],ocultar_codigos=True,recordar=True,mostrar_al_terminar=True)
 
 for i,q in enumerate(Q,1): q['orden']=i
-doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-19.2','zona_horaria':'America/El_Salvador',
+doc={'estudio':'Customer Experience SISTEMA FEDECRÉDITO 2026','version':'2026-12-22.1','zona_horaria':'America/El_Salvador',
      'cierre':'¡Muchas gracias por su colaboración, que tenga un feliz día!','listas':{'ENTIDADES':ENTIDADES},'preguntas':Q}
 json.dump(doc,open(sys.argv[3],'w'),ensure_ascii=False,indent=1)
 print(len(Q),'preguntas')

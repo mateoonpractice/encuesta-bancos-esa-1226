@@ -77,6 +77,7 @@ Campos de una pregunta (orden del arreglo = orden de la encuesta; `orden` 1..N):
 | `seccion`, `titulo`, `texto_previo`, `instruccion` | Encabezado, texto que se lee, texto antes (intro), recuadro amarillo para el encuestador |
 | `tipo` | `unica`, `multiple`, `abierta`, `escala`, `texto`, `telefono` |
 | `obligatoria` | Por defecto `true`. `false` = se puede dejar vacía (si se llena, se valida) |
+| `retirada` | `true` = ya no se pregunta, pero sigue en el Excel y el servidor acepta los datos previos. Usar con `obligatoria: false` |
 | `opciones` | `[{codigo, etiqueta, exclusiva?, no_leer?, abre_texto?}]`. `abre_texto` = texto del campo obligatorio que aparece al marcar ("Especifique" para Otro) |
 | `opciones_de_lista` | Usa una lista compartida de `listas` (ej. 58 entidades en P1 y LUGAR) |
 | `opciones_desde` | `{pregunta, modo:"marcadas", siempre:[…]}`: solo las opciones marcadas en otra pregunta (P2 desde P1; P31B desde P31A + Ninguno) |
